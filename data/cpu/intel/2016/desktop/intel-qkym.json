@@ -8,7 +8,7 @@
   "stepping": "A0",
   "cpuid": "506E8",
   "sample_revision": "es1",
-  "retail_equivalent": "core-i5-7400",
+  "retail_equivalent": "intel-core-i5-7400",
   "first_seen_date": null,
   "release_date": null,
   "segment": "desktop",

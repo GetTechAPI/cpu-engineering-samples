@@ -8,7 +8,7 @@
   "stepping": "R0",
   "cpuid": null,
   "sample_revision": "es1",
-  "retail_equivalent": "xeon-e-2276m",
+  "retail_equivalent": "intel-xeon-e-2276m",
   "first_seen_date": null,
   "release_date": null,
   "segment": "laptop",

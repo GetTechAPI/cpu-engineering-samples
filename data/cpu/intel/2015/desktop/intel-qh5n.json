@@ -8,7 +8,7 @@
   "stepping": "A0",
   "cpuid": "506E0",
   "sample_revision": "es1",
-  "retail_equivalent": "xeon-e3-1230-v5",
+  "retail_equivalent": "intel-xeon-e3-1230-v5",
   "first_seen_date": null,
   "release_date": null,
   "segment": "desktop",
