@@ -8,7 +8,7 @@
   "stepping": "G0",
   "cpuid": null,
   "sample_revision": "es1",
-  "retail_equivalent": "core-i5-12500t",
+  "retail_equivalent": "intel-core-i5-12500t",
   "first_seen_date": null,
   "release_date": null,
   "segment": "desktop",

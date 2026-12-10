@@ -8,7 +8,7 @@
   "stepping": "Q0",
   "cpuid": "506E1",
   "sample_revision": "es1",
-  "retail_equivalent": "core-i5-6400t",
+  "retail_equivalent": "intel-core-i5-6400t",
   "first_seen_date": null,
   "release_date": null,
   "segment": "desktop",
