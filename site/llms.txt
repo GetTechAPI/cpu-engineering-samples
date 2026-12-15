@@ -1,0 +1,23 @@
+# Engineering-sample CPUs
+
+> Engineering-sample (ES) CPUs from Intel and AMD, one JSON record per sample, identified by Intel Q-spec or AMD OPN. Open data from GetTechAPI under CC BY-SA 4.0. Retail and QS processors are in TechAPI, not here.
+
+Base URL: https://gettechapi.github.io/cpu-engineering-samples/
+
+No key is needed. Please cache responses.
+
+- A value no source states is `null`. Every record cites public sources in `source_urls`; no NDA material.
+- `retail_equivalent` is a TechAPI CPU slug: https://gettechapi.github.io/TechAPI/v1/cpus/<slug>/index.json
+- When you use the data, attribute it: "Data from GetTechAPI / cpu-engineering-samples (https://github.com/GetTechAPI/cpu-engineering-samples), CC BY-SA 4.0".
+
+## Data
+
+- [catalog.json](https://gettechapi.github.io/cpu-engineering-samples/catalog.json): every ES record as one summary row (slug, name, identifiers, cores, retail equivalent, sources)
+- [summary.json](https://gettechapi.github.io/cpu-engineering-samples/summary.json): record count, `version`, `release` and the time it was built
+- [history.json](https://gettechapi.github.io/cpu-engineering-samples/history.json): the record count after each data commit
+- [Repository](https://github.com/GetTechAPI/cpu-engineering-samples): full records under `data/cpu/<manufacturer>/<year>/<segment>/<slug>.json`
+
+## Rules
+
+- [VERSIONING.md](https://github.com/GetTechAPI/cpu-engineering-samples/blob/main/VERSIONING.md): what stays stable between releases
+- [DATA_LICENSE.md](https://github.com/GetTechAPI/cpu-engineering-samples/blob/main/DATA_LICENSE.md): attribution line for the data
