@@ -4,6 +4,27 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>cpu-engineering-samples — ES CPU catalog</title>
+    <meta
+      name="description"
+      content="Engineering-sample (ES) CPUs from Intel and AMD, identified by Q-spec or OPN, with public sources. Retail and QS processors are in TechAPI."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        "name": "Engineering-sample CPUs",
+        "description": "Engineering-sample (ES) CPUs from Intel and AMD, one record per sample, identified by Intel Q-spec or AMD OPN, each citing public sources.",
+        "url": "https://gettechapi.github.io/cpu-engineering-samples/",
+        "sameAs": "https://github.com/GetTechAPI/cpu-engineering-samples",
+        "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "isAccessibleForFree": true,
+        "creator": {"@type": "Organization", "name": "GetTechAPI", "url": "https://github.com/GetTechAPI"},
+        "distribution": [
+          {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://gettechapi.github.io/cpu-engineering-samples/catalog.json"},
+          {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://gettechapi.github.io/cpu-engineering-samples/summary.json"}
+        ]
+      }
+    </script>
     <style>
       :root {
         color-scheme: light dark;
@@ -84,6 +105,14 @@
         ES processors are pre-production parts. They are not for sale, not
         warranted, and this list is not an Intel or AMD product. Records cite
         public third-party sources only.
+      </p>
+      <p class="lede">
+        Machine-readable:
+        <a href="catalog.json">catalog.json</a> (every record),
+        <a href="summary.json">summary.json</a>,
+        <a href="history.json">history.json</a>. No key is needed; please cache
+        responses. Data is CC BY-SA 4.0 —
+        <a href="https://github.com/GetTechAPI/cpu-engineering-samples">repository</a>.
       </p>
       <table>
         <thead>
