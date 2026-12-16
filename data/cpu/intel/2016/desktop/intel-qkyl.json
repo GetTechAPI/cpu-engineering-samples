@@ -8,7 +8,7 @@
   "stepping": "A0",
   "cpuid": "506E8",
   "sample_revision": "es1",
-  "retail_equivalent": "core-i7-7700t",
+  "retail_equivalent": "intel-core-i7-7700t",
   "first_seen_date": null,
   "release_date": null,
   "segment": "desktop",

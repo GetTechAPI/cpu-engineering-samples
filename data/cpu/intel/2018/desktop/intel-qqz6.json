@@ -8,7 +8,7 @@
   "stepping": "P0",
   "cpuid": "906EC",
   "sample_revision": "es1",
-  "retail_equivalent": "core-i9-9900t",
+  "retail_equivalent": "intel-core-i9-9900t",
   "first_seen_date": null,
   "release_date": null,
   "segment": "desktop",

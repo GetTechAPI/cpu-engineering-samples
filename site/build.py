@@ -1,4 +1,12 @@
-"""Build a static catalog.json from ES CPU records."""
+"""Build the static site payload: catalog.json, summary.json and history.json.
+
+`catalog.json` is the bulk file: one summary row per ES record. `summary.json`
+carries `count`, `version` (the shape of what this site publishes, `v1` until a
+breaking change), `release` (the newest `data-YYYY.MM.DD` tag the build
+contains, or null) and `generated_at`.
+
+Run with: python site/build.py
+"""
 
 from __future__ import annotations
 
@@ -13,10 +21,22 @@ DATA = ROOT / "data" / "cpu"
 OUT = Path(__file__).resolve().parent / "catalog.json"
 HISTORY = Path(__file__).resolve().parent / "history.json"
 SUMMARY = Path(__file__).resolve().parent / "summary.json"
+VERSION = "v1"
 
 
 def git(*args: str) -> str:
     return subprocess.run(["git", *args], cwd=ROOT, check=True, capture_output=True, text=True).stdout
+
+
+def latest_release() -> str | None:
+    """The newest data-YYYY.MM.DD tag reachable from HEAD, if any."""
+    result = subprocess.run(
+        ["git", "describe", "--tags", "--abbrev=0", "--match", "data-*"],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    if result.returncode != 0:
+        return None  # no release tag yet
+    return result.stdout.strip() or None
 
 
 def build_history() -> list[dict]:
@@ -57,6 +77,8 @@ def main() -> int:
     # a catalog's .length stopped being viable there.
     summary = {
         "count": len(records),
+        "version": VERSION,
+        "release": latest_release(),
         "generated_at": datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
     SUMMARY.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")

@@ -8,7 +8,7 @@
   "stepping": "P0",
   "cpuid": null,
   "sample_revision": "es1",
-  "retail_equivalent": "core-i9-9850hk",
+  "retail_equivalent": null,
   "first_seen_date": null,
   "release_date": null,
   "segment": "laptop",

@@ -8,7 +8,7 @@
   "stepping": "B0",
   "cpuid": null,
   "sample_revision": "es1",
-  "retail_equivalent": "core-i9-12900kf",
+  "retail_equivalent": "intel-core-i9-12900kf",
   "first_seen_date": "2021-08-01",
   "release_date": null,
   "segment": "desktop",
